@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+devia_data/
+credenciales.py
+*.log
+*.session
