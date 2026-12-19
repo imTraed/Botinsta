@@ -8,24 +8,9 @@ Organic growth bot for Instagram that behaves like a human. Built in Python to r
 >
 > **Solo con fines educativos.** Automatizar acciones en Instagram va contra sus Términos de Servicio y puede provocar el bloqueo de la cuenta. Este código se publica para estudiar la automatización con APIs privadas y la simulación de comportamiento humano. Úsalo bajo tu propia responsabilidad.
 
-```mermaid
-flowchart LR
-    A[Start / Inicio] --> B{Active hours?<br/>Horario activo?}
-    B -- No --> W[Sleep until 7:00<br/>Dormir hasta las 7:00]
-    W --> B
-    B -- Yes / Sí --> C[Login with saved device<br/>Login con dispositivo guardado]
-    C --> D[Session / Sesión]
-    D --> E[Browse feed and explore<br/>Navegar feed y explorar]
-    D --> F[Follow audience of target accounts<br/>Seguir audiencia de cuentas objetivo]
-    D --> G[Likes, comments, stories<br/>Likes, comentarios, historias]
-    E & F & G --> H{Daily / hourly limits<br/>Límites diarios / por hora}
-    H -- Reached / Alcanzado --> I[Long human pause<br/>Pausa humana larga]
-    H -- OK --> J[Random delay 45-180 s<br/>Pausa aleatoria 45-180 s]
-    J --> D
-    I --> B
-    C -. Challenge / IP block .-> K[Wait, rebuild client, retry<br/>Esperar, reconstruir cliente, reintentar]
-    K --> C
-```
+<p align="center">
+  <img src="screenshots/flujo.png" alt="Bot session flow / Flujo de una sesion del bot" width="100%">
+</p>
 
 ---
 
